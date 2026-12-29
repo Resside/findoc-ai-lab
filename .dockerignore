@@ -1,0 +1,7 @@
+target
+.git
+.local
+.env
+reports
+docs
+scripts

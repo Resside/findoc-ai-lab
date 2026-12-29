@@ -1,0 +1,554 @@
+{
+  "abstention_precision": 0.20754716981132076,
+  "abstention_recall": 1.0,
+  "accuracy": 0.20754716981132076,
+  "answerable": 84,
+  "answerable_exact_match": 0.0,
+  "answered": 0,
+  "categories": {
+    "conflict": {
+      "correct": 6,
+      "total": 6
+    },
+    "direct": {
+      "correct": 0,
+      "total": 54
+    },
+    "paraphrase": {
+      "correct": 0,
+      "total": 24
+    },
+    "revision": {
+      "correct": 0,
+      "total": 6
+    },
+    "unanswerable": {
+      "correct": 16,
+      "total": 16
+    }
+  },
+  "citation_precision": null,
+  "citations_returned": 0,
+  "cost_note": "No billed cost telemetry. Not estimated.",
+  "cost_usd": null,
+  "coverage": 0.0,
+  "failures": [
+    {
+      "actual": null,
+      "expected": "USD 146 million",
+      "id": "Q001",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 17 million",
+      "id": "Q002",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 22 million",
+      "id": "Q003",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 9 million",
+      "id": "Q004",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "370 employees",
+      "id": "Q005",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 158 million",
+      "id": "Q006",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 18 million",
+      "id": "Q007",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 10 million",
+      "id": "Q008",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "388 employees",
+      "id": "Q009",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 17 million",
+      "id": "Q010",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 22 million",
+      "id": "Q011",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 9 million",
+      "id": "Q012",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "370 employees",
+      "id": "Q013",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 158 million",
+      "id": "Q014",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 167 million",
+      "id": "Q018",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 20 million",
+      "id": "Q019",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 26 million",
+      "id": "Q020",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 11 million",
+      "id": "Q021",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "413 employees",
+      "id": "Q022",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 179 million",
+      "id": "Q023",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 21 million",
+      "id": "Q024",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 12 million",
+      "id": "Q025",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "431 employees",
+      "id": "Q026",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 20 million",
+      "id": "Q027",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 26 million",
+      "id": "Q028",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 11 million",
+      "id": "Q029",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "413 employees",
+      "id": "Q030",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 179 million",
+      "id": "Q031",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 188 million",
+      "id": "Q035",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 23 million",
+      "id": "Q036",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 30 million",
+      "id": "Q037",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 13 million",
+      "id": "Q038",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "456 employees",
+      "id": "Q039",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 200 million",
+      "id": "Q040",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 24 million",
+      "id": "Q041",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 14 million",
+      "id": "Q042",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "474 employees",
+      "id": "Q043",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 23 million",
+      "id": "Q044",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 30 million",
+      "id": "Q045",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 13 million",
+      "id": "Q046",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "456 employees",
+      "id": "Q047",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 200 million",
+      "id": "Q048",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 209 million",
+      "id": "Q052",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 26 million",
+      "id": "Q053",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 34 million",
+      "id": "Q054",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 15 million",
+      "id": "Q055",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "499 employees",
+      "id": "Q056",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 221 million",
+      "id": "Q057",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 27 million",
+      "id": "Q058",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 16 million",
+      "id": "Q059",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "517 employees",
+      "id": "Q060",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 26 million",
+      "id": "Q061",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 34 million",
+      "id": "Q062",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 15 million",
+      "id": "Q063",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "499 employees",
+      "id": "Q064",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 221 million",
+      "id": "Q065",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 230 million",
+      "id": "Q069",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 29 million",
+      "id": "Q070",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 38 million",
+      "id": "Q071",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 17 million",
+      "id": "Q072",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "542 employees",
+      "id": "Q073",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 242 million",
+      "id": "Q074",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 30 million",
+      "id": "Q075",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 18 million",
+      "id": "Q076",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "560 employees",
+      "id": "Q077",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 29 million",
+      "id": "Q078",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 38 million",
+      "id": "Q079",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 17 million",
+      "id": "Q080",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "542 employees",
+      "id": "Q081",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 242 million",
+      "id": "Q082",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 251 million",
+      "id": "Q086",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 32 million",
+      "id": "Q087",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 42 million",
+      "id": "Q088",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 19 million",
+      "id": "Q089",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "585 employees",
+      "id": "Q090",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 263 million",
+      "id": "Q091",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 33 million",
+      "id": "Q092",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 20 million",
+      "id": "Q093",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "603 employees",
+      "id": "Q094",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 32 million",
+      "id": "Q095",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 42 million",
+      "id": "Q096",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 19 million",
+      "id": "Q097",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "585 employees",
+      "id": "Q098",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 263 million",
+      "id": "Q099",
+      "reason": "model_did_not_return_supported_evidence"
+    }
+  ],
+  "format": "json",
+  "latency_us": {
+    "max": 459356,
+    "p50": 343269,
+    "p95": 430378
+  },
+  "mode": "grounded-llm",
+  "model": "smollm2-135m-instruct-q4_k_m",
+  "model_calls": 84,
+  "questions": 106,
+  "should_abstain": 22,
+  "validation_rejections": 84,
+  "value_match": "strict"
+}

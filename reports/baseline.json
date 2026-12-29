@@ -1,0 +1,49 @@
+{
+  "abstention_precision": 1.0,
+  "abstention_recall": 1.0,
+  "accuracy": 1.0,
+  "answerable": 84,
+  "answerable_exact_match": 1.0,
+  "answered": 84,
+  "categories": {
+    "conflict": {
+      "correct": 6,
+      "total": 6
+    },
+    "direct": {
+      "correct": 54,
+      "total": 54
+    },
+    "paraphrase": {
+      "correct": 24,
+      "total": 24
+    },
+    "revision": {
+      "correct": 6,
+      "total": 6
+    },
+    "unanswerable": {
+      "correct": 16,
+      "total": 16
+    }
+  },
+  "citation_precision": 1.0,
+  "citations_returned": 84,
+  "cost_note": "No billed cost telemetry. Not estimated.",
+  "cost_usd": null,
+  "coverage": 0.7924528301886793,
+  "failures": [],
+  "format": null,
+  "latency_us": {
+    "max": 152,
+    "p50": 43,
+    "p95": 88
+  },
+  "mode": "extractive-baseline",
+  "model": null,
+  "model_calls": 0,
+  "questions": 106,
+  "should_abstain": 22,
+  "validation_rejections": 0,
+  "value_match": null
+}

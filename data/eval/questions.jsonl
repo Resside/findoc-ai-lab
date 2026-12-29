@@ -1,0 +1,106 @@
+{"id": "Q001", "category": "direct", "question": "What was Aster Quay's revenue for FY2024?", "expected": "USD 146 million", "doc": "aster-quay-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q002", "category": "direct", "question": "What was Aster Quay's operating income for FY2024?", "expected": "USD 17 million", "doc": "aster-quay-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q003", "category": "direct", "question": "What was Aster Quay's operating cash flow for FY2024?", "expected": "USD 22 million", "doc": "aster-quay-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q004", "category": "direct", "question": "What was Aster Quay's capital expenditure for FY2024?", "expected": "USD 9 million", "doc": "aster-quay-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q005", "category": "direct", "question": "What was Aster Quay's staff headcount for FY2024?", "expected": "370 employees", "doc": "aster-quay-2024-r1", "page": 6, "section": "People"}
+{"id": "Q006", "category": "direct", "question": "What was Aster Quay's revenue for FY2025?", "expected": "USD 158 million", "doc": "aster-quay-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q007", "category": "direct", "question": "What was Aster Quay's operating income for FY2025?", "expected": "USD 18 million", "doc": "aster-quay-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q008", "category": "direct", "question": "What was Aster Quay's capital expenditure for FY2025?", "expected": "USD 10 million", "doc": "aster-quay-2025-r2", "page": 5, "section": "Investment"}
+{"id": "Q009", "category": "direct", "question": "What was Aster Quay's staff headcount for FY2025?", "expected": "388 employees", "doc": "aster-quay-2025-r2", "page": 6, "section": "People"}
+{"id": "Q010", "category": "paraphrase", "question": "In 2024, how much did Aster Quay report for operating profit?", "expected": "USD 17 million", "doc": "aster-quay-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q011", "category": "paraphrase", "question": "In 2024, how much did Aster Quay report for cash from operations?", "expected": "USD 22 million", "doc": "aster-quay-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q012", "category": "paraphrase", "question": "In 2024, how much did Aster Quay report for capex?", "expected": "USD 9 million", "doc": "aster-quay-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q013", "category": "paraphrase", "question": "In 2024, how much did Aster Quay report for number of employees?", "expected": "370 employees", "doc": "aster-quay-2024-r1", "page": 6, "section": "People"}
+{"id": "Q014", "category": "revision", "question": "According to the revised filing, what were Aster Quay's net sales for 2025?", "expected": "USD 158 million", "doc": "aster-quay-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q015", "category": "conflict", "question": "Give me Aster Quay's cash from operations in 2025.", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q016", "category": "unanswerable", "question": "What was Aster Quay's revenue for FY2028?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q017", "category": "unanswerable", "question": "What was Aster Quay's dividend in 2024?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q018", "category": "direct", "question": "What was Brindle Loom's revenue for FY2024?", "expected": "USD 167 million", "doc": "brindle-loom-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q019", "category": "direct", "question": "What was Brindle Loom's operating income for FY2024?", "expected": "USD 20 million", "doc": "brindle-loom-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q020", "category": "direct", "question": "What was Brindle Loom's operating cash flow for FY2024?", "expected": "USD 26 million", "doc": "brindle-loom-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q021", "category": "direct", "question": "What was Brindle Loom's capital expenditure for FY2024?", "expected": "USD 11 million", "doc": "brindle-loom-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q022", "category": "direct", "question": "What was Brindle Loom's staff headcount for FY2024?", "expected": "413 employees", "doc": "brindle-loom-2024-r1", "page": 6, "section": "People"}
+{"id": "Q023", "category": "direct", "question": "What was Brindle Loom's revenue for FY2025?", "expected": "USD 179 million", "doc": "brindle-loom-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q024", "category": "direct", "question": "What was Brindle Loom's operating income for FY2025?", "expected": "USD 21 million", "doc": "brindle-loom-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q025", "category": "direct", "question": "What was Brindle Loom's capital expenditure for FY2025?", "expected": "USD 12 million", "doc": "brindle-loom-2025-r2", "page": 5, "section": "Investment"}
+{"id": "Q026", "category": "direct", "question": "What was Brindle Loom's staff headcount for FY2025?", "expected": "431 employees", "doc": "brindle-loom-2025-r2", "page": 6, "section": "People"}
+{"id": "Q027", "category": "paraphrase", "question": "In 2024, how much did Brindle Loom report for operating profit?", "expected": "USD 20 million", "doc": "brindle-loom-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q028", "category": "paraphrase", "question": "In 2024, how much did Brindle Loom report for cash from operations?", "expected": "USD 26 million", "doc": "brindle-loom-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q029", "category": "paraphrase", "question": "In 2024, how much did Brindle Loom report for capex?", "expected": "USD 11 million", "doc": "brindle-loom-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q030", "category": "paraphrase", "question": "In 2024, how much did Brindle Loom report for number of employees?", "expected": "413 employees", "doc": "brindle-loom-2024-r1", "page": 6, "section": "People"}
+{"id": "Q031", "category": "revision", "question": "According to the revised filing, what were Brindle Loom's net sales for 2025?", "expected": "USD 179 million", "doc": "brindle-loom-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q032", "category": "conflict", "question": "Give me Brindle Loom's cash from operations in 2025.", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q033", "category": "unanswerable", "question": "What was Brindle Loom's revenue for FY2028?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q034", "category": "unanswerable", "question": "What was Brindle Loom's dividend in 2024?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q035", "category": "direct", "question": "What was Cobalt Canopy's revenue for FY2024?", "expected": "USD 188 million", "doc": "cobalt-canopy-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q036", "category": "direct", "question": "What was Cobalt Canopy's operating income for FY2024?", "expected": "USD 23 million", "doc": "cobalt-canopy-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q037", "category": "direct", "question": "What was Cobalt Canopy's operating cash flow for FY2024?", "expected": "USD 30 million", "doc": "cobalt-canopy-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q038", "category": "direct", "question": "What was Cobalt Canopy's capital expenditure for FY2024?", "expected": "USD 13 million", "doc": "cobalt-canopy-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q039", "category": "direct", "question": "What was Cobalt Canopy's staff headcount for FY2024?", "expected": "456 employees", "doc": "cobalt-canopy-2024-r1", "page": 6, "section": "People"}
+{"id": "Q040", "category": "direct", "question": "What was Cobalt Canopy's revenue for FY2025?", "expected": "USD 200 million", "doc": "cobalt-canopy-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q041", "category": "direct", "question": "What was Cobalt Canopy's operating income for FY2025?", "expected": "USD 24 million", "doc": "cobalt-canopy-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q042", "category": "direct", "question": "What was Cobalt Canopy's capital expenditure for FY2025?", "expected": "USD 14 million", "doc": "cobalt-canopy-2025-r2", "page": 5, "section": "Investment"}
+{"id": "Q043", "category": "direct", "question": "What was Cobalt Canopy's staff headcount for FY2025?", "expected": "474 employees", "doc": "cobalt-canopy-2025-r2", "page": 6, "section": "People"}
+{"id": "Q044", "category": "paraphrase", "question": "In 2024, how much did Cobalt Canopy report for operating profit?", "expected": "USD 23 million", "doc": "cobalt-canopy-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q045", "category": "paraphrase", "question": "In 2024, how much did Cobalt Canopy report for cash from operations?", "expected": "USD 30 million", "doc": "cobalt-canopy-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q046", "category": "paraphrase", "question": "In 2024, how much did Cobalt Canopy report for capex?", "expected": "USD 13 million", "doc": "cobalt-canopy-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q047", "category": "paraphrase", "question": "In 2024, how much did Cobalt Canopy report for number of employees?", "expected": "456 employees", "doc": "cobalt-canopy-2024-r1", "page": 6, "section": "People"}
+{"id": "Q048", "category": "revision", "question": "According to the revised filing, what were Cobalt Canopy's net sales for 2025?", "expected": "USD 200 million", "doc": "cobalt-canopy-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q049", "category": "conflict", "question": "Give me Cobalt Canopy's cash from operations in 2025.", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q050", "category": "unanswerable", "question": "What was Cobalt Canopy's revenue for FY2028?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q051", "category": "unanswerable", "question": "What was Cobalt Canopy's dividend in 2024?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q052", "category": "direct", "question": "What was Dovetail Vale's revenue for FY2024?", "expected": "USD 209 million", "doc": "dovetail-vale-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q053", "category": "direct", "question": "What was Dovetail Vale's operating income for FY2024?", "expected": "USD 26 million", "doc": "dovetail-vale-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q054", "category": "direct", "question": "What was Dovetail Vale's operating cash flow for FY2024?", "expected": "USD 34 million", "doc": "dovetail-vale-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q055", "category": "direct", "question": "What was Dovetail Vale's capital expenditure for FY2024?", "expected": "USD 15 million", "doc": "dovetail-vale-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q056", "category": "direct", "question": "What was Dovetail Vale's staff headcount for FY2024?", "expected": "499 employees", "doc": "dovetail-vale-2024-r1", "page": 6, "section": "People"}
+{"id": "Q057", "category": "direct", "question": "What was Dovetail Vale's revenue for FY2025?", "expected": "USD 221 million", "doc": "dovetail-vale-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q058", "category": "direct", "question": "What was Dovetail Vale's operating income for FY2025?", "expected": "USD 27 million", "doc": "dovetail-vale-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q059", "category": "direct", "question": "What was Dovetail Vale's capital expenditure for FY2025?", "expected": "USD 16 million", "doc": "dovetail-vale-2025-r2", "page": 5, "section": "Investment"}
+{"id": "Q060", "category": "direct", "question": "What was Dovetail Vale's staff headcount for FY2025?", "expected": "517 employees", "doc": "dovetail-vale-2025-r2", "page": 6, "section": "People"}
+{"id": "Q061", "category": "paraphrase", "question": "In 2024, how much did Dovetail Vale report for operating profit?", "expected": "USD 26 million", "doc": "dovetail-vale-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q062", "category": "paraphrase", "question": "In 2024, how much did Dovetail Vale report for cash from operations?", "expected": "USD 34 million", "doc": "dovetail-vale-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q063", "category": "paraphrase", "question": "In 2024, how much did Dovetail Vale report for capex?", "expected": "USD 15 million", "doc": "dovetail-vale-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q064", "category": "paraphrase", "question": "In 2024, how much did Dovetail Vale report for number of employees?", "expected": "499 employees", "doc": "dovetail-vale-2024-r1", "page": 6, "section": "People"}
+{"id": "Q065", "category": "revision", "question": "According to the revised filing, what were Dovetail Vale's net sales for 2025?", "expected": "USD 221 million", "doc": "dovetail-vale-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q066", "category": "conflict", "question": "Give me Dovetail Vale's cash from operations in 2025.", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q067", "category": "unanswerable", "question": "What was Dovetail Vale's revenue for FY2028?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q068", "category": "unanswerable", "question": "What was Dovetail Vale's dividend in 2024?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q069", "category": "direct", "question": "What was Ember Spindle's revenue for FY2024?", "expected": "USD 230 million", "doc": "ember-spindle-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q070", "category": "direct", "question": "What was Ember Spindle's operating income for FY2024?", "expected": "USD 29 million", "doc": "ember-spindle-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q071", "category": "direct", "question": "What was Ember Spindle's operating cash flow for FY2024?", "expected": "USD 38 million", "doc": "ember-spindle-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q072", "category": "direct", "question": "What was Ember Spindle's capital expenditure for FY2024?", "expected": "USD 17 million", "doc": "ember-spindle-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q073", "category": "direct", "question": "What was Ember Spindle's staff headcount for FY2024?", "expected": "542 employees", "doc": "ember-spindle-2024-r1", "page": 6, "section": "People"}
+{"id": "Q074", "category": "direct", "question": "What was Ember Spindle's revenue for FY2025?", "expected": "USD 242 million", "doc": "ember-spindle-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q075", "category": "direct", "question": "What was Ember Spindle's operating income for FY2025?", "expected": "USD 30 million", "doc": "ember-spindle-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q076", "category": "direct", "question": "What was Ember Spindle's capital expenditure for FY2025?", "expected": "USD 18 million", "doc": "ember-spindle-2025-r2", "page": 5, "section": "Investment"}
+{"id": "Q077", "category": "direct", "question": "What was Ember Spindle's staff headcount for FY2025?", "expected": "560 employees", "doc": "ember-spindle-2025-r2", "page": 6, "section": "People"}
+{"id": "Q078", "category": "paraphrase", "question": "In 2024, how much did Ember Spindle report for operating profit?", "expected": "USD 29 million", "doc": "ember-spindle-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q079", "category": "paraphrase", "question": "In 2024, how much did Ember Spindle report for cash from operations?", "expected": "USD 38 million", "doc": "ember-spindle-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q080", "category": "paraphrase", "question": "In 2024, how much did Ember Spindle report for capex?", "expected": "USD 17 million", "doc": "ember-spindle-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q081", "category": "paraphrase", "question": "In 2024, how much did Ember Spindle report for number of employees?", "expected": "542 employees", "doc": "ember-spindle-2024-r1", "page": 6, "section": "People"}
+{"id": "Q082", "category": "revision", "question": "According to the revised filing, what were Ember Spindle's net sales for 2025?", "expected": "USD 242 million", "doc": "ember-spindle-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q083", "category": "conflict", "question": "Give me Ember Spindle's cash from operations in 2025.", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q084", "category": "unanswerable", "question": "What was Ember Spindle's revenue for FY2028?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q085", "category": "unanswerable", "question": "What was Ember Spindle's dividend in 2024?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q086", "category": "direct", "question": "What was Fallow Arc's revenue for FY2024?", "expected": "USD 251 million", "doc": "fallow-arc-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q087", "category": "direct", "question": "What was Fallow Arc's operating income for FY2024?", "expected": "USD 32 million", "doc": "fallow-arc-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q088", "category": "direct", "question": "What was Fallow Arc's operating cash flow for FY2024?", "expected": "USD 42 million", "doc": "fallow-arc-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q089", "category": "direct", "question": "What was Fallow Arc's capital expenditure for FY2024?", "expected": "USD 19 million", "doc": "fallow-arc-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q090", "category": "direct", "question": "What was Fallow Arc's staff headcount for FY2024?", "expected": "585 employees", "doc": "fallow-arc-2024-r1", "page": 6, "section": "People"}
+{"id": "Q091", "category": "direct", "question": "What was Fallow Arc's revenue for FY2025?", "expected": "USD 263 million", "doc": "fallow-arc-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q092", "category": "direct", "question": "What was Fallow Arc's operating income for FY2025?", "expected": "USD 33 million", "doc": "fallow-arc-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q093", "category": "direct", "question": "What was Fallow Arc's capital expenditure for FY2025?", "expected": "USD 20 million", "doc": "fallow-arc-2025-r2", "page": 5, "section": "Investment"}
+{"id": "Q094", "category": "direct", "question": "What was Fallow Arc's staff headcount for FY2025?", "expected": "603 employees", "doc": "fallow-arc-2025-r2", "page": 6, "section": "People"}
+{"id": "Q095", "category": "paraphrase", "question": "In 2024, how much did Fallow Arc report for operating profit?", "expected": "USD 32 million", "doc": "fallow-arc-2024-r1", "page": 2, "section": "Performance"}
+{"id": "Q096", "category": "paraphrase", "question": "In 2024, how much did Fallow Arc report for cash from operations?", "expected": "USD 42 million", "doc": "fallow-arc-2024-r1", "page": 4, "section": "Liquidity"}
+{"id": "Q097", "category": "paraphrase", "question": "In 2024, how much did Fallow Arc report for capex?", "expected": "USD 19 million", "doc": "fallow-arc-2024-r1", "page": 5, "section": "Investment"}
+{"id": "Q098", "category": "paraphrase", "question": "In 2024, how much did Fallow Arc report for number of employees?", "expected": "585 employees", "doc": "fallow-arc-2024-r1", "page": 6, "section": "People"}
+{"id": "Q099", "category": "revision", "question": "According to the revised filing, what were Fallow Arc's net sales for 2025?", "expected": "USD 263 million", "doc": "fallow-arc-2025-r2", "page": 2, "section": "Performance"}
+{"id": "Q100", "category": "conflict", "question": "Give me Fallow Arc's cash from operations in 2025.", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q101", "category": "unanswerable", "question": "What was Fallow Arc's revenue for FY2028?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q102", "category": "unanswerable", "question": "What was Fallow Arc's dividend in 2024?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q103", "category": "unanswerable", "question": "What was Aster Quay's revenue in Germany in 2025?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q104", "category": "unanswerable", "question": "Compare the revenue of Cobalt Canopy and Aster Quay for 2024.", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q105", "category": "unanswerable", "question": "How much tax did Brindle Loom pay in 2024?", "expected": null, "doc": null, "page": null, "section": null}
+{"id": "Q106", "category": "unanswerable", "question": "What was Fallow Arc's quarterly revenue in 2025?", "expected": null, "doc": null, "page": null, "section": null}

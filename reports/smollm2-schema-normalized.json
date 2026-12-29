@@ -1,0 +1,164 @@
+{
+  "abstention_precision": 0.5365853658536586,
+  "abstention_recall": 1.0,
+  "accuracy": 0.8207547169811321,
+  "answerable": 84,
+  "answerable_exact_match": 0.7738095238095238,
+  "answered": 65,
+  "categories": {
+    "conflict": {
+      "correct": 6,
+      "total": 6
+    },
+    "direct": {
+      "correct": 41,
+      "total": 54
+    },
+    "paraphrase": {
+      "correct": 18,
+      "total": 24
+    },
+    "revision": {
+      "correct": 6,
+      "total": 6
+    },
+    "unanswerable": {
+      "correct": 16,
+      "total": 16
+    }
+  },
+  "citation_precision": 1.0,
+  "citations_returned": 65,
+  "cost_note": "No billed cost telemetry. Not estimated.",
+  "cost_usd": null,
+  "coverage": 0.6132075471698113,
+  "failures": [
+    {
+      "actual": null,
+      "expected": "370 employees",
+      "id": "Q005",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "388 employees",
+      "id": "Q009",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "370 employees",
+      "id": "Q013",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "413 employees",
+      "id": "Q022",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "431 employees",
+      "id": "Q026",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "413 employees",
+      "id": "Q030",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "456 employees",
+      "id": "Q039",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "474 employees",
+      "id": "Q043",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "456 employees",
+      "id": "Q047",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "499 employees",
+      "id": "Q056",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "517 employees",
+      "id": "Q060",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "499 employees",
+      "id": "Q064",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "542 employees",
+      "id": "Q073",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "USD 30 million",
+      "id": "Q075",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "560 employees",
+      "id": "Q077",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "542 employees",
+      "id": "Q081",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "585 employees",
+      "id": "Q090",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "603 employees",
+      "id": "Q094",
+      "reason": "model_did_not_return_supported_evidence"
+    },
+    {
+      "actual": null,
+      "expected": "585 employees",
+      "id": "Q098",
+      "reason": "model_did_not_return_supported_evidence"
+    }
+  ],
+  "format": "schema",
+  "latency_us": {
+    "max": 371893,
+    "p50": 182509,
+    "p95": 283592
+  },
+  "mode": "grounded-llm",
+  "model": "smollm2-135m-instruct-q4_k_m",
+  "model_calls": 84,
+  "questions": 106,
+  "should_abstain": 22,
+  "validation_rejections": 19,
+  "value_match": "punctuation"
+}
